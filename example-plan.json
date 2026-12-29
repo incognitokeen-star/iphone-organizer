@@ -1,0 +1,19 @@
+{
+ "made_for": "iPhone 15",
+ "dock": ["com.apple.mobilephone", "com.apple.MobileSMS"],
+ "page1": ["com.apple.camera", "com.apple.mobileslideshow"],
+ "folders": {
+  "Utilities": ["com.apple.calculator", "com.apple.compass"],
+  "Reading": ["com.apple.iBooks", "com.apple.news"]
+ },
+ "names": {
+  "com.apple.mobilephone": "Phone",
+  "com.apple.MobileSMS": "Messages",
+  "com.apple.camera": "Camera",
+  "com.apple.mobileslideshow": "Photos",
+  "com.apple.calculator": "Calculator",
+  "com.apple.compass": "Compass",
+  "com.apple.iBooks": "Books",
+  "com.apple.news": "News"
+ }
+}

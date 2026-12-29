@@ -1,0 +1,8 @@
+# Your own data. Never commit these: they list every app on your phone.
+saved/
+layout-plan.json
+delete-list.json
+
+.venv/
+__pycache__/
+*.pyc
