@@ -15,9 +15,17 @@ Sort your iPhone's Home Screen into folders from a Windows PC, over USB. No jail
 | `DELETE OFFLOADED APPS.bat` | Optional. Deletes only offloaded apps that you listed. **This can't be undone.** |
 
 ## You need
-- Windows and Python 3.10 to 3.13
-- **Apple Devices** from the Microsoft Store, opened once
+- A Windows PC with Python 3.10 to 3.13
+- **Apple Devices**, the free app by Apple Inc.
 - A USB cable that carries data
+
+### Install Apple Devices first
+Windows can't talk to an iPhone over USB without Apple's software, so do this before anything else:
+1. Get **Apple Devices** from the Microsoft Store. Check that the publisher is **Apple Inc.** Apple links to it from its [download page](https://support.apple.com/118290).
+2. Open it once, plug in your iPhone, and tap **Trust** on the phone.
+3. Close it before you move your apps.
+
+If you see "Windows can't talk to iPhones yet", this app is missing or hasn't been opened yet.
 
 ## How to use it
 1. Back up your iPhone.
